@@ -20,24 +20,24 @@
     },
     "ux": {
       "percent": 100.0,
-      "detail": "stage 2 done: art direction, tokens, flows, 7 prototypes, 20 screenshots, 2 critique rounds; awaiting G2",
-      "status": "active",
+      "detail": "G2 approved: art direction + prototypes frozen",
+      "status": "done",
       "agent": "ux-ui-designer",
-      "updated": "2026-12-27T18:50:21+00:00"
+      "updated": "2026-12-27T18:55:13+00:00"
     },
     "architecture": {
       "percent": 100.0,
-      "detail": "stage 3 done: design.md, openapi.yaml (23 ops), 6 ADRs, threat model, permission matrix, test strategy; awaiting G2",
-      "status": "active",
+      "detail": "G2 approved: design.md + api/openapi.yaml (23 ops) frozen contract",
+      "status": "done",
       "agent": "web-architect",
-      "updated": "2026-12-27T18:50:21+00:00"
+      "updated": "2026-12-27T18:55:14+00:00"
     },
     "planning": {
-      "percent": 0,
-      "detail": "not started",
-      "status": "todo",
-      "agent": null,
-      "updated": null
+      "percent": 2.0,
+      "detail": "stage 4 dispatched: planner (specs/001/tasks.md board, groups A/B/C, disjoint files, risk tags, estimate)",
+      "status": "active",
+      "agent": "planner",
+      "updated": "2026-12-27T18:55:54+00:00"
     },
     "build": {
       "percent": 0,
@@ -75,9 +75,9 @@
       "updated": "2026-12-27T17:57:03+00:00"
     },
     "G2": {
-      "status": "pending",
-      "approver": null,
-      "updated": null
+      "status": "approved",
+      "approver": "Sajjad (via AskUserQuestion)",
+      "updated": "2026-12-27T18:55:13+00:00"
     },
     "G3": {
       "status": "pending",
@@ -104,8 +104,8 @@
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "bf3951a",
-    "last_stage": "02-ux",
+    "last_commit": "1148282",
+    "last_stage": "02-g2",
     "pending_push": false,
     "checkpoints": [
       {
@@ -155,9 +155,15 @@
         "commit": "bf3951a",
         "message": "02-ux: reference board, art direction, tokens, flows, prototypes, screenshots, G2 packet",
         "pushed": true
+      },
+      {
+        "stage": "02-ux-g2",
+        "commit": "646641a",
+        "message": "stage 2 UX (bf3951a) + stage 3 architecture (1e82359) complete; G2 packet ready, awaiting human",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-27T18:21:29+00:00"
+    "updated": "2026-12-27T18:50:36+00:00"
   },
   "deploy": {
     "url": null,

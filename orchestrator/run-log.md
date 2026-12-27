@@ -37,3 +37,6 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-27 stage 2 complete: art direction «کاشی و پوستر» (Lalezar+Vazirmatn, lapis/saffron), design tokens, 3 flows, screen states, 7 prototypes, 20 screenshots, critique rounds 1-2
 - 2026-12-27 [02-ux] bf3951a on main (pushed): UX deliverables + G2 packet
 - 2026-12-27 GATE G2: packet prepared, awaiting human decision
+- 2026-12-27T18:50:36+00:00 [02-ux-g2] 646641a on main (pushed): stage 2 UX (bf3951a) + stage 3 architecture (1e82359) complete; G2 packet ready, awaiting human
+- 2026-12-27 GATE G2: APPROVED by Sajjad (via AskUserQuestion); UX + architecture frozen; [02-g2] 1148282 on main (pushed)
+- 2026-12-27 18:56 UTC SubagentStart: planner
