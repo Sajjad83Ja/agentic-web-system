@@ -88,3 +88,16 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-27 task A3 merged: 465a3ed on task/A3-api-skeleton, merge on main (pushed); code-reviewer APPROVE. 28 A3 tests, full 105 green; express 5.3.0. Notes carried: validate chaining overwrites res.locals.valid; Retry-After needs details.retryAfterSeconds; TRUST_PROXY=true over-trusts.
 - 2026-12-27 task A4 in_progress: auth-engineer dispatched (branch task/A4-auth-core). Task B5 frontend foundations dispatched in parallel on frontend lane (same working tree, disjoint paths src/web/**, tests/unit/web/**; will be committed on task/B5-web-foundations after A4 merges)
 
+- 2026-12-27T20:03:46+00:00 [05-build] f647bf2 on main (pushed): build: A3 merged (reviewed); A4 + B5 dispatched in parallel lanes, board 3/18 merged
+- 2026-12-27 20:03 UTC SubagentStart: frontend-engineer
+- 2026-12-27 20:04 UTC SubagentStop: unknown
+- 2026-12-27 20:12 UTC SubagentStop: unknown
+- 2026-12-27 20:13 UTC SubagentStop: auth-engineer
+- 2026-12-27 20:14 UTC SubagentStart: code-reviewer
+- 2026-12-27 20:14 UTC SubagentStop: unknown
+- 2026-12-27 20:14 UTC SubagentStop: unknown
+- 2026-12-27 20:17 UTC SubagentStop: code-reviewer
+- 2026-12-27 20:18 UTC SubagentStart: api-engineer
+- 2026-12-27 task A4 merged: 99f6ba6 on task/A4-auth-core, merge c3426ff + board 098bde9 on main (pushed); code-reviewer APPROVE. 38 auth tests green (full suite was 143 at agent completion). Notes carried: lockout-rejected attempts not recorded as login_ip; csrf token 256-bit vs 128-bit min (stronger).
+- 2026-12-27 task B1 in_progress: api-engineer dispatched (branch task/B1-events) while B5 still running on frontend lane; 2 active tasks (one per lane).
+
