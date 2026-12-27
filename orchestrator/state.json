@@ -34,17 +34,17 @@
     },
     "planning": {
       "percent": 100.0,
-      "detail": "stage 4 done: tasks.md (18 tasks: A=4, B=9, C=5; R1-R61 traceability; 18 todo); G3 packet ready; awaiting human",
-      "status": "active",
+      "detail": "G3 approved: 18-task board frozen; Stage 5 build starts with A1",
+      "status": "done",
       "agent": "planner",
-      "updated": "2026-12-27T19:09:28+00:00"
+      "updated": "2026-12-27T19:14:04+00:00"
     },
     "build": {
-      "percent": 0,
-      "detail": "not started",
-      "status": "todo",
-      "agent": null,
-      "updated": null
+      "percent": 2.0,
+      "detail": "Stage 5 build started: backend lane A1 (workspace scaffold + shared contracts) in progress; frontend lane B5 next",
+      "status": "active",
+      "agent": "api-engineer",
+      "updated": "2026-12-27T19:15:31+00:00"
     },
     "verify": {
       "percent": 0,
@@ -80,9 +80,9 @@
       "updated": "2026-12-27T18:55:13+00:00"
     },
     "G3": {
-      "status": "pending",
-      "approver": null,
-      "updated": null
+      "status": "approved",
+      "approver": "Sajjad (via AskUserQuestion)",
+      "updated": "2026-12-27T19:14:03+00:00"
     },
     "G4": {
       "status": "pending",
@@ -111,7 +111,7 @@
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "537c790",
+    "last_commit": "57f80ae",
     "last_stage": "04-planning",
     "pending_push": false,
     "checkpoints": [
@@ -180,9 +180,15 @@
         "commit": "537c790",
         "message": "04-planning: tasks.md board (18 tasks), G3 gate packet",
         "pushed": true
+      },
+      {
+        "stage": "04-planning",
+        "commit": "57f80ae",
+        "message": "stage 4 tasks.md committed (537c790); G3 packet ready, awaiting human",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-27T18:56:40+00:00"
+    "updated": "2026-12-27T19:09:45+00:00"
   },
   "deploy": {
     "url": null,
