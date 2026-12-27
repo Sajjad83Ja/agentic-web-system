@@ -154,3 +154,11 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-28 01:15 UTC task B6 merged on board (8/18); commit 9a61f1d pushed (board: B6 merged, B7 ready).
 - 2026-12-28 01:15 UTC task B7 in_progress: frontend-engineer dispatched on frontend lane (discovery list with URL filters + Jalali dates, event detail + seat map + guest-auth return with seats, login/register with error summary + redirect sanitisation, main.tsx imports styles/index.css). B3 still in_progress on backend lane. 2 active agents max respected.
   - B7 brief notes: may minimally adjust tests/unit/web/routes.test.tsx placeholder assertions; auth tests in tests/unit/web/features/auth/**; no new deps.
+- 2026-12-27T21:30:35+00:00 [05-build] 56dbc0e on main (pushed): build: B6 merged (reviewed, 8/18); B7 student pages dispatched
+- 2026-12-27 21:31 UTC SubagentStop: unknown
+- 2026-12-27 21:32 UTC SubagentStop: integrations-jobs
+- 2026-12-27 21:33 UTC SubagentStart: code-reviewer
+
+- 2026-12-28 01:45 UTC task B3 implementation done by integrations-jobs (untracked in tree): src/api/integrations/payments/gateway.ts; src/api/modules/payments/{idempotency,timeout,service}.ts; src/api/modules/orders/{service,routes}.ts; 4 test files. 60 B3 tests pass (7+6 unit, 29 payments, 12 orders); regression holds/events/health 41 pass; tsc clean. Deviations reported: (a) confirm on `expired` order with valid created attempt → stored 409 HOLD_EXPIRED (R30) not ORDER_NOT_PAYABLE; (b) only last4 persisted so card class inferred from last4; (c) ownership check before idempotency lookup; (d) lazy/timeout expiry commits in its own tx before main confirm tx (fix: expiry was rolling back with thrown 409/422). Bug found+fixed during testing: expiry rollback.
+  - For B4: add `api.use('/orders', createOrdersRouter(db, cfg, now));` in src/api/app.ts. For C3: call `expireTimedOutAttemptsInTx(db, now)` inside runSweep alongside expireDueHoldsInTx.
+- 2026-12-28 01:45 UTC board: B3 -> in_review, B7 -> in_progress (correction: B7 had been dispatched without moving its board row); commit 68c28d6 pushed. B3 code-reviewer dispatched (scoped: gateway/payments/orders + 4 test files; ignore in-flight web work).
