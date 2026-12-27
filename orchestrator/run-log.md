@@ -144,3 +144,13 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 
 - 2026-12-28 00:50 UTC gateway recovery: inference server on port 4099 back (user restarted it; 4099 LISTENING, HTTP 200). Both agents that died at 20:59 UTC (B3 integrations-jobs, B6 code-reviewer) had failed on ECONNREFUSED before producing anything; B6 work itself was complete on disk and committed by orchestrator as d916e96 after verification (tsc clean, 91/91 a11y tests, full suite 368/368).
 - 2026-12-28 00:50 UTC B3 re-dispatched on backend lane (integrations-jobs, brief unchanged; board commit 1aaa1e5); B6 code review dispatched on frontend lane (code-reviewer, scoped to styles/ui/SeatMap/Countdown/tests/a11y/axe-core). 2 active agents max respected.
+- 2026-12-27T21:19:55+00:00 [05-build] c2b7fff on main (pushed): build: B6 in review (368 tests); B3 re-dispatched after gateway recovery
+- 2026-12-27 21:20 UTC SubagentStop: unknown
+- 2026-12-27 21:27 UTC SubagentStop: unknown
+- 2026-12-27 21:28 UTC SubagentStop: code-reviewer
+- 2026-12-27 21:30 UTC SubagentStart: frontend-engineer
+
+- 2026-12-28 01:15 UTC task B6 code review: VERDICT APPROVE (5 non-blocking findings, carried forward): (1) components.css select chevron rotate(45deg) points left in RTL; (2) .tabs overflow-x clips focus ring; (3) base.css focus shadow paints saffron under 2-4px ink outline, --focus-ring unused; (4) ErrorSummary never self-focuses — B7 must call focusById('error-summary'); (5) tests/a11y absent from src/web/tsconfig.json include. Reviewer ran vitest 189/189 (a11y 91), tsc clean, web build ok (JS 115.86 kB gz; CSS not yet imported — B7 wires it). Note: B6 had been committed directly on main as d916e96 by orchestrator after agent died mid-review (no task branch / merge commit); honest deviation from branch+merge convention.
+- 2026-12-28 01:15 UTC task B6 merged on board (8/18); commit 9a61f1d pushed (board: B6 merged, B7 ready).
+- 2026-12-28 01:15 UTC task B7 in_progress: frontend-engineer dispatched on frontend lane (discovery list with URL filters + Jalali dates, event detail + seat map + guest-auth return with seats, login/register with error summary + redirect sanitisation, main.tsx imports styles/index.css). B3 still in_progress on backend lane. 2 active agents max respected.
+  - B7 brief notes: may minimally adjust tests/unit/web/routes.test.tsx placeholder assertions; auth tests in tests/unit/web/features/auth/**; no new deps.
