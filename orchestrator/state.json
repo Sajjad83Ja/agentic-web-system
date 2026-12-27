@@ -19,18 +19,18 @@
       "updated": "2026-12-27T17:57:03+00:00"
     },
     "ux": {
-      "percent": 2.0,
-      "detail": "stage 2 dispatched: ux-ui-designer (reference board, art direction, prototypes, screenshots)",
+      "percent": 100.0,
+      "detail": "stage 2 done: art direction, tokens, flows, 7 prototypes, 20 screenshots, 2 critique rounds; awaiting G2",
       "status": "active",
       "agent": "ux-ui-designer",
-      "updated": "2026-12-27T17:58:05+00:00"
+      "updated": "2026-12-27T18:50:21+00:00"
     },
     "architecture": {
-      "percent": 90.0,
-      "detail": "stage 3 outputs written: design.md (554), openapi.yaml (23 ops, yaml-lint ok), 6 ADRs, threat model, permission matrix, test strategy; awaiting stage 2 UX for G2",
+      "percent": 100.0,
+      "detail": "stage 3 done: design.md, openapi.yaml (23 ops), 6 ADRs, threat model, permission matrix, test strategy; awaiting G2",
       "status": "active",
       "agent": "web-architect",
-      "updated": "2026-12-27T18:21:04+00:00"
+      "updated": "2026-12-27T18:50:21+00:00"
     },
     "planning": {
       "percent": 0,
@@ -104,8 +104,8 @@
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "1e82359",
-    "last_stage": "03-architecture",
+    "last_commit": "bf3951a",
+    "last_stage": "02-ux",
     "pending_push": false,
     "checkpoints": [
       {
@@ -143,9 +143,21 @@
         "commit": "1e82359",
         "message": "03-architecture: design.md, api/openapi.yaml (23 ops), ADRs 0001-0006, threat model, permission matrix, test strategy",
         "pushed": true
+      },
+      {
+        "stage": "03-architecture",
+        "commit": "7025219",
+        "message": "stage 3 architecture committed (1e82359); stage 2 UX resumed",
+        "pushed": true
+      },
+      {
+        "stage": "02-ux",
+        "commit": "bf3951a",
+        "message": "02-ux: reference board, art direction, tokens, flows, prototypes, screenshots, G2 packet",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-27T17:59:16+00:00"
+    "updated": "2026-12-27T18:21:29+00:00"
   },
   "deploy": {
     "url": null,

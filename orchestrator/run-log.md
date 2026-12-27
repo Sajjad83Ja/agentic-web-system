@@ -31,3 +31,9 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-27 stage 3 complete (fresh retry succeeded): design.md 554 lines, openapi.yaml 23 ops (yaml-lint ok, 23 x-authz), 6 ADRs, threat-model, permission-matrix, test-strategy
 - 2026-12-27 [03-architecture] 1e82359 on main (pushed): architecture docs
 - 2026-12-27 stage 2 watchdog: ux-ui-designer first run stopped with only fonts on disk; resumed once with write-first brief
+- 2026-12-27T18:21:29+00:00 [03-architecture] 7025219 on main (pushed): stage 3 architecture committed (1e82359); stage 2 UX resumed
+- 2026-12-27 18:21 UTC SubagentStop: unknown
+- 2026-12-27 18:48 UTC SubagentStop: ux-ui-designer
+- 2026-12-27 stage 2 complete: art direction «کاشی و پوستر» (Lalezar+Vazirmatn, lapis/saffron), design tokens, 3 flows, screen states, 7 prototypes, 20 screenshots, critique rounds 1-2
+- 2026-12-27 [02-ux] bf3951a on main (pushed): UX deliverables + G2 packet
+- 2026-12-27 GATE G2: packet prepared, awaiting human decision
