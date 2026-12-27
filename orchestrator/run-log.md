@@ -54,3 +54,17 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-27 GATE G3: APPROVED by Sajjad (via AskUserQuestion); tasks.md frozen; [04-g3] 693c5f8 on main (pushed)
 - 2026-12-27 stage 5 build START: backend lane (A1 api-engineer, then A2 database-engineer...) + frontend lane (B5 frontend-engineer after A1) ; Agent Team strategy: sequential reviewed tasks first, team if available
 
+- 2026-12-27T19:15:40+00:00 [04-g3] ae046c0 on main (pushed): G3 approved by human; stage 5 build started (A1 dispatched)
+- 2026-12-27 19:22 UTC SubagentStart: api-engineer
+- 2026-12-27 stage 5 dispatch note: Agent Teams tool (team_name) is deprecated/ignored in this runtime -> honest fallback to sequential subagents per task, one task active at a time, branches task/<ID>-<slug>, code-reviewer independent review before orchestrator merge
+- 2026-12-27 task A1 in_progress: api-engineer dispatched (branch task/A1-workspace)
+
+- 2026-12-27 19:22 UTC SubagentStop: unknown
+- 2026-12-27 19:30 UTC SubagentStop: api-engineer
+- 2026-12-27 19:31 UTC SubagentStart: code-reviewer
+- 2026-12-27 19:31 UTC SubagentStop: unknown
+- 2026-12-27 19:34 UTC SubagentStop: code-reviewer
+- 2026-12-27 19:35 UTC SubagentStart: database-engineer
+- 2026-12-27 task A1 merged: fd8caef on task/A1-workspace, merge a730f44 on main (pushed); code-reviewer APPROVE (4 non-blocking notes: Jalali date validity for B1, zod unknown-key message mapping for A3 validate, vitest passWithNoTests, expiry UTC rounding). 38 shared tests green, typecheck ok, traceability 8/58. board: 1 merged.
+- 2026-12-27 task A2 in_progress: database-engineer dispatched (branch task/A2-db)
+
