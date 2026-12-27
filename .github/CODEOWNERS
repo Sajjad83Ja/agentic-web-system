@@ -1,0 +1,3 @@
+# Replace @OWNER with Sajjad's GitHub handle. Risky paths need human review.
+.github/** infra/** AGENTS.md .claude/** orchestrator/** @OWNER
+db/migrations/** src/api/auth/** src/api/integrations/** @OWNER

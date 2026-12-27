@@ -1,0 +1,118 @@
+{
+  "project": "(no project yet)",
+  "lane": null,
+  "target": {
+    "repo": null,
+    "path": null
+  },
+  "budget": {
+    "used": 0,
+    "limit": 0,
+    "unit": "tokens"
+  },
+  "stages": {
+    "requirements": {
+      "percent": 0,
+      "detail": "not started",
+      "status": "todo",
+      "agent": null,
+      "updated": null
+    },
+    "ux": {
+      "percent": 0,
+      "detail": "not started",
+      "status": "todo",
+      "agent": null,
+      "updated": null
+    },
+    "architecture": {
+      "percent": 0,
+      "detail": "not started",
+      "status": "todo",
+      "agent": null,
+      "updated": null
+    },
+    "planning": {
+      "percent": 0,
+      "detail": "not started",
+      "status": "todo",
+      "agent": null,
+      "updated": null
+    },
+    "build": {
+      "percent": 0,
+      "detail": "not started",
+      "status": "todo",
+      "agent": null,
+      "updated": null
+    },
+    "verify": {
+      "percent": 0,
+      "detail": "not started",
+      "status": "todo",
+      "agent": null,
+      "updated": null
+    },
+    "release": {
+      "percent": 0,
+      "detail": "not started",
+      "status": "todo",
+      "agent": null,
+      "updated": null
+    },
+    "operate": {
+      "percent": 0,
+      "detail": "not started",
+      "status": "todo",
+      "agent": null,
+      "updated": null
+    }
+  },
+  "gates": {
+    "G1": {
+      "status": "pending",
+      "approver": null,
+      "updated": null
+    },
+    "G2": {
+      "status": "pending",
+      "approver": null,
+      "updated": null
+    },
+    "G3": {
+      "status": "pending",
+      "approver": null,
+      "updated": null
+    },
+    "G4": {
+      "status": "pending",
+      "approver": null,
+      "updated": null
+    },
+    "G5": {
+      "status": "pending",
+      "approver": null,
+      "updated": null
+    },
+    "G6": {
+      "status": "pending",
+      "approver": null,
+      "updated": null
+    }
+  },
+  "task_counts": {},
+  "git": {
+    "branch": null,
+    "remote": null,
+    "last_commit": null,
+    "last_stage": null,
+    "pending_push": false,
+    "checkpoints": []
+  },
+  "deploy": {
+    "url": null,
+    "commit": null,
+    "approved": false,
+    "updated": null
+  }
+}
