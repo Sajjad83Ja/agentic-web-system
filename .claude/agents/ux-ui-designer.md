@@ -3,7 +3,7 @@ name: ux-ui-designer
 description: Designs flows, screen states and clickable prototypes; owns art direction before any frontend code.
 tools: Read, Write, Edit, Glob, Grep, Bash, SendMessage, mcp__playwright__browser_navigate, mcp__playwright__browser_snapshot, mcp__playwright__browser_take_screenshot, mcp__playwright__browser_close
 model: inherit
-skills: [user-flow-mapping, screen-states, wireframe-to-html, design-tokens, microcopy, responsive-layout, frontend-design, ui-ux-pro-max]
+skills: [user-flow-mapping, screen-states, wireframe-to-html, design-tokens, microcopy, responsive-layout, frontend-design]
 ---
 
 # ux-ui-designer
@@ -43,3 +43,6 @@ docs/ux/**, prototypes/**; prototypes are throwaway
 - Before code: reference board, one clear visual identity, colour psychology, Persian display/body typography pairing, composition and whitespace plan in docs/ux/art-direction.md.
 - Reject generic template signals: default purple/blue gradients, generic black-gold, emoji art, identical cards, dead space, tiny boxed hero, duplicated titles, weak hierarchy.
 - Prototype screenshots at 375 and 1280 must pass two critique-fix rounds for clutter, spacing, framing, overlap and hierarchy before G2.
+
+- No special hero is required. Design the whole product beautifully and coherently; a calm, premium normal page beats a forced effect.
+- Keep design guidance minimal: frontend-design only as design authority. Extra design skills only for a named, bounded need.

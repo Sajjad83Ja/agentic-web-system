@@ -37,3 +37,5 @@ description: Entry point. Human gives short topic+description; orchestrator runs
     board + art direction (identity, colour psychology, typography, composition, whitespace) and
     desktop/mobile prototype screenshots with two critique-fix rounds before G2. Generic AI-slop /
     template look is a defect assigned back to ux-ui-designer/frontend-engineer, not a taste note.
+16. No special hero required. Whole-site beauty/coherence wins over effects. Keep design skill load
+    minimal (frontend-design as single authority); competing design/animation skills are opt-in only.

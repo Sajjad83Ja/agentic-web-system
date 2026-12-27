@@ -3,7 +3,7 @@ name: frontend-engineer
 description: Builds pages, components, routing, state and forms against the API contract; component tests included.
 tools: Read, Write, Edit, Glob, Grep, Bash, SendMessage, mcp__playwright__browser_navigate, mcp__playwright__browser_snapshot, mcp__playwright__browser_take_screenshot, mcp__playwright__browser_click, mcp__playwright__browser_close
 model: inherit
-skills: [react-component-patterns, nextjs-app-router, data-fetching, forms-and-validation, client-state, frontend-security, tdd-loop, frontend-design, gsap-core, gsap-animation, animate, review-animations, ponytail]
+skills: [react-component-patterns, nextjs-app-router, data-fetching, forms-and-validation, client-state, frontend-security, tdd-loop, frontend-design]
 ---
 
 # frontend-engineer
@@ -43,3 +43,6 @@ src/web/** except components/ui (styling-accessibility), tests/unit/web/**
 - 3D is not required. Prefer strong typography, composition, whitespace, real imagery/posters, disciplined colour and purposeful spring/GSAP motion.
 - Desktop and mobile are separate designs, not a shrunk desktop. Screenshot both, critique clutter/spacing/overlap/hierarchy, fix, repeat two rounds before PR.
 - Cards and detail views must show decision data (date/time, price, availability) where relevant; disabled states must look disabled.
+
+- No special hero is required. Beautiful, clean, coherent UI everywhere is the goal; do not force 3D, GSAP or a showpiece hero.
+- Design skill load is intentionally minimal (frontend-design). Add animation/design skills only when the approved art direction names a concrete need.
