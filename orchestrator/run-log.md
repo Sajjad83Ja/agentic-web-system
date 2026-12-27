@@ -101,3 +101,15 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-27 task A4 merged: 99f6ba6 on task/A4-auth-core, merge c3426ff + board 098bde9 on main (pushed); code-reviewer APPROVE. 38 auth tests green (full suite was 143 at agent completion). Notes carried: lockout-rejected attempts not recorded as login_ip; csrf token 256-bit vs 128-bit min (stronger).
 - 2026-12-27 task B1 in_progress: api-engineer dispatched (branch task/B1-events) while B5 still running on frontend lane; 2 active tasks (one per lane).
 
+- 2026-12-27T20:18:20+00:00 [05-build] cc83583 on main (pushed): build: A4 merged (reviewed); B1 dispatched on backend lane, board 4/18 merged
+- 2026-12-27 20:24 UTC SubagentStop: unknown
+- 2026-12-27 20:25 UTC SubagentStop: api-engineer
+- 2026-12-27 20:25 UTC SubagentStart: code-reviewer
+- 2026-12-27 20:27 UTC SubagentStop: frontend-engineer
+- 2026-12-27 20:27 UTC SubagentStart: code-reviewer
+- 2026-12-27 20:28 UTC SubagentStop: code-reviewer
+- 2026-12-27 20:29 UTC SubagentStart: api-engineer
+- 2026-12-27 task B1 merged: 3336f7a on task/B1-events, merge on main (pushed); code-reviewer APPROVE. 13 events tests, scoped backend 98 green. Notes carried: lazy.ts string now should be .sssZ/epoch ms; lower() ASCII-only q; jalali helper in modules not lib; ORDER BY row_label lexicographic for >26 rows (B4 row labels); getAppDb(:memory:) not tracked.
+- 2026-12-27 task B5 implementation finished (untracked, under review): 98 web tests green, vite build ok (initial JS 115.86 kB gzip), jalaali-js lazy chunk 2.58 kB. Reviewer dispatched.
+- 2026-12-27 task B2 in_progress: api-engineer dispatched (branch task/B2-holds) - atomic claim/checkout/sweep, critical concurrency. B5 in_review on frontend lane.
+
