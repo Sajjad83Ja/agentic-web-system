@@ -119,3 +119,23 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-27 task B5 merged: d334c08 on task/B5-web-foundations, merge ea471b4 + board b1445ea on main (pushed); code-reviewer APPROVE. 136 web+shared tests; initial JS 115.86 kB gz. Notes carried: query retry is safe superset; vite strictPort false; placeholder comments name wrong successor (cosmetic); App.tsx handler wiring covered only by C1 E2E.
 - 2026-12-28 task B6 in_progress: styling-accessibility dispatched (design tokens/CSS/SeatMap/Countdown, axe) alongside B2 on backend lane.
 
+- 2026-12-27T20:33:16+00:00 [05-build] cbdd538 on main (pushed): build: B5 merged (reviewed); B6 dispatched, board 6/18 merged
+- 2026-12-27 20:38 UTC SubagentStop: api-engineer
+- 2026-12-27 20:39 UTC SubagentStart: code-reviewer
+- 2026-12-27 20:46 UTC SubagentStop: unknown
+- 2026-12-27 20:46 UTC SubagentStop: code-reviewer
+- 2026-12-27 20:46 UTC SubagentStart: api-engineer
+- 2026-12-27 20:48 UTC SubagentStop: unknown
+- 2026-12-27 20:53 UTC SubagentStop: api-engineer
+- 2026-12-27 20:53 UTC SubagentStop: styling-accessibility
+- 2026-12-27 20:54 UTC SubagentStart: code-reviewer
+- 2026-12-27 20:54 UTC SubagentStop: unknown
+- 2026-12-27 20:55 UTC SubagentStop: code-reviewer
+- 2026-12-27 20:56 UTC SubagentStop: unknown
+- 2026-12-27 20:59 UTC SubagentStart: integrations-jobs
+- 2026-12-27 20:59 UTC SubagentStart: code-reviewer
+
+- 2026-12-28 00:26 UTC task B2 merged: 631cbf1 on main (merge of f803ea1, task/B2-holds; pushed); code-reviewer APPROVE on re-review (single-batch 110x10 concurrency test). 20 holds tests + 3 concurrency tests green; board 7/18 merged (commit b49ca68).
+- 2026-12-28 00:27 UTC task B6 implementation finished by styling-accessibility (uncommitted in tree): 91 a11y tests green (+ B5 98 = 189 passed on merged main tree), axe 0 violations on SeatMap/forms/primitives/Countdown, CSS 46.74 kB (8.96 kB gz), JS initial unchanged 115.87 kB gz. code-reviewer dispatched for B6 review (scoped: styles, ui, SeatMap, Countdown, tests/a11y, axe-core dep).
+- 2026-12-28 00:27 UTC task B3 in_progress: integrations-jobs dispatched on backend lane (payments gateway, attempts, idempotent confirm, cancel, orders read; critical payment). B6 in_review on frontend lane. 2 active agents max respected.
+  - B3 brief notes: router exported as createOrdersRouter(db,cfg,now) mounted at /api/orders via createApp mount option in tests; do NOT edit app.ts (B4 owns mount line); timeout-attempt expiry helper exported for C3 to wire into 30 s sweep.
