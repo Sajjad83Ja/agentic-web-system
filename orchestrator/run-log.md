@@ -16,3 +16,18 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-27 stage 2 dispatch: ux-ui-designer; stage 3 dispatch: web-architect (max 2 active)
 - 2026-12-27 17:58 UTC SubagentStart: web-architect
 - 2026-12-27 17:58 UTC SubagentStart: ux-ui-designer
+- 2026-12-27T17:59:16+00:00 [01-g1] b4daf1a on main (pushed): G1 approved by human; stage 2 (ux-ui-designer) and stage 3 (web-architect) dispatched
+- 2026-12-27 17:59 UTC SubagentStop: unknown
+- 2026-12-27 18:05 UTC SubagentStop: web-architect
+- 2026-12-27 18:06 UTC SubagentStart: web-architect
+- 2026-12-27 18:07 UTC SubagentStop: unknown
+- 2026-12-27 18:11 UTC SubagentStop: web-architect
+- 2026-12-27 18:12 UTC SubagentStart: web-architect
+- 2026-12-27 stage 3 fallback: first web-architect run wrote zero files (spent budget on doc fetches, no Bash); resumed once -> stopped again with no files; retried once as a fresh web-architect with explicit write-first instruction and no research phase (honest fallback recorded)
+- 2026-12-27 18:12 UTC SubagentStop: unknown
+- 2026-12-27 18:19 UTC SubagentStop: ux-ui-designer
+- 2026-12-27 18:19 UTC SubagentStart: ux-ui-designer
+- 2026-12-27 18:20 UTC SubagentStop: web-architect
+- 2026-12-27 stage 3 complete (fresh retry succeeded): design.md 554 lines, openapi.yaml 23 ops (yaml-lint ok, 23 x-authz), 6 ADRs, threat-model, permission-matrix, test-strategy
+- 2026-12-27 [03-architecture] 1e82359 on main (pushed): architecture docs
+- 2026-12-27 stage 2 watchdog: ux-ui-designer first run stopped with only fonts on disk; resumed once with write-first brief

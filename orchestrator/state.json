@@ -26,11 +26,11 @@
       "updated": "2026-12-27T17:58:05+00:00"
     },
     "architecture": {
-      "percent": 2.0,
-      "detail": "stage 3 dispatched: web-architect (design.md, openapi.yaml, ADRs, threat model)",
+      "percent": 90.0,
+      "detail": "stage 3 outputs written: design.md (554), openapi.yaml (23 ops, yaml-lint ok), 6 ADRs, threat model, permission matrix, test strategy; awaiting stage 2 UX for G2",
       "status": "active",
       "agent": "web-architect",
-      "updated": "2026-12-27T17:58:05+00:00"
+      "updated": "2026-12-27T18:21:04+00:00"
     },
     "planning": {
       "percent": 0,
@@ -104,8 +104,8 @@
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "68c056e",
-    "last_stage": "01-requirements-g1",
+    "last_commit": "1e82359",
+    "last_stage": "03-architecture",
     "pending_push": false,
     "checkpoints": [
       {
@@ -131,9 +131,21 @@
         "commit": "cf7781c",
         "message": "01-requirements: spec complete, G1 packet ready, awaiting human approval",
         "pushed": true
+      },
+      {
+        "stage": "01-g1",
+        "commit": "b4daf1a",
+        "message": "G1 approved by human; stage 2 (ux-ui-designer) and stage 3 (web-architect) dispatched",
+        "pushed": true
+      },
+      {
+        "stage": "03-architecture",
+        "commit": "1e82359",
+        "message": "03-architecture: design.md, api/openapi.yaml (23 ops), ADRs 0001-0006, threat model, permission matrix, test strategy",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-27T17:53:56+00:00"
+    "updated": "2026-12-27T17:59:16+00:00"
   },
   "deploy": {
     "url": null,
