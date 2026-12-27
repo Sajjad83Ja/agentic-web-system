@@ -40,3 +40,12 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-27T18:50:36+00:00 [02-ux-g2] 646641a on main (pushed): stage 2 UX (bf3951a) + stage 3 architecture (1e82359) complete; G2 packet ready, awaiting human
 - 2026-12-27 GATE G2: APPROVED by Sajjad (via AskUserQuestion); UX + architecture frozen; [02-g2] 1148282 on main (pushed)
 - 2026-12-27 18:56 UTC SubagentStart: planner
+- 2026-12-27T18:56:40+00:00 [02-g2-approved] 950c2f5 on main (pushed): G2 approved by human; stage 4 planner dispatched
+- 2026-12-27 18:57 UTC SubagentStop: unknown
+- 2026-12-27 19:05 UTC SubagentStop: planner
+- 2026-12-27 19:05 UTC SubagentStart: planner
+- 2026-12-27 early env check (orchestrator, node 24.21 memory db): node:sqlite DatabaseSync works; SQLite 3.53.4; partial unique index (CREATE UNIQUE INDEX ... WHERE) enforced; run().changes present; PRAGMA foreign_keys/busy_timeout readable -> resolves 3 UNVERIFIED items from design.md before stage 5
+- 2026-12-27 19:06 UTC SubagentStop: unknown
+- 2026-12-27 19:08 UTC SubagentStop: planner
+- 2026-12-27 stage 4 complete: tasks.md 18 tasks (A=4,B=9,C=5), board.py counts ok; [04-planning] 537c790 pushed; GATE G3 awaiting human
+- 2026-12-27 stage 4 watchdog: planner first run stopped without writing; resumed once with write-first + backbone -> tasks.md written

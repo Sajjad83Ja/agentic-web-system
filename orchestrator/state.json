@@ -33,11 +33,11 @@
       "updated": "2026-12-27T18:55:14+00:00"
     },
     "planning": {
-      "percent": 2.0,
-      "detail": "stage 4 dispatched: planner (specs/001/tasks.md board, groups A/B/C, disjoint files, risk tags, estimate)",
+      "percent": 100.0,
+      "detail": "stage 4 done: tasks.md (18 tasks: A=4, B=9, C=5; R1-R61 traceability; 18 todo); G3 packet ready; awaiting human",
       "status": "active",
       "agent": "planner",
-      "updated": "2026-12-27T18:55:54+00:00"
+      "updated": "2026-12-27T19:09:28+00:00"
     },
     "build": {
       "percent": 0,
@@ -100,12 +100,19 @@
       "updated": null
     }
   },
-  "task_counts": {},
+  "task_counts": {
+    "todo": 18,
+    "in_progress": 0,
+    "in_review": 0,
+    "changes_requested": 0,
+    "merged": 0,
+    "blocked": 0
+  },
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "1148282",
-    "last_stage": "02-g2",
+    "last_commit": "537c790",
+    "last_stage": "04-planning",
     "pending_push": false,
     "checkpoints": [
       {
@@ -161,9 +168,21 @@
         "commit": "646641a",
         "message": "stage 2 UX (bf3951a) + stage 3 architecture (1e82359) complete; G2 packet ready, awaiting human",
         "pushed": true
+      },
+      {
+        "stage": "02-g2-approved",
+        "commit": "950c2f5",
+        "message": "G2 approved by human; stage 4 planner dispatched",
+        "pushed": true
+      },
+      {
+        "stage": "04-planning",
+        "commit": "537c790",
+        "message": "04-planning: tasks.md board (18 tasks), G3 gate packet",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-27T18:50:36+00:00"
+    "updated": "2026-12-27T18:56:40+00:00"
   },
   "deploy": {
     "url": null,
