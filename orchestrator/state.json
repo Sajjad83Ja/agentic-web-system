@@ -40,11 +40,11 @@
       "updated": "2026-12-27T19:14:04+00:00"
     },
     "build": {
-      "percent": 60.0,
-      "detail": "10/18 merged (B4 tickets+admin); C3 integration wiring in progress (backend); B7 student pages 1 in review (frontend)",
+      "percent": 58.9,
+      "detail": "10/18 merged; C3 integration wiring in progress (backend); B7 fix round 1 (frontend, 1 blocking finding)",
       "status": "active",
-      "agent": "api-engineer (C3), code-reviewer (B7)",
-      "updated": "2026-12-27T22:02:55+00:00"
+      "agent": "api-engineer (C3), frontend-engineer (B7 fix round 1)",
+      "updated": "2026-12-27T22:04:10+00:00"
     },
     "verify": {
       "percent": 0,
@@ -103,15 +103,15 @@
   "task_counts": {
     "todo": 6,
     "in_progress": 1,
-    "in_review": 1,
-    "changes_requested": 0,
+    "in_review": 0,
+    "changes_requested": 1,
     "merged": 10,
     "blocked": 0
   },
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "82f31ce",
+    "last_commit": "6c23a72",
     "last_stage": "05-build",
     "pending_push": false,
     "checkpoints": [
@@ -276,9 +276,15 @@
         "commit": "82f31ce",
         "message": "build: B7 student pages 1 implementation done -> in review; B4 in review",
         "pushed": true
+      },
+      {
+        "stage": "05-build",
+        "commit": "6c23a72",
+        "message": "build: B4 merged (reviewed, 10/18); C3 integration wiring dispatched; B7 in review",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-27T21:56:21+00:00"
+    "updated": "2026-12-27T22:02:59+00:00"
   },
   "deploy": {
     "url": null,
