@@ -11,3 +11,8 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-27 stage 1 complete: spec.md 61 reqs (52 Must), 36 Gherkin, research-notes; G1 packet prepared
 - 2026-12-27 [01-requirements] a583fa7 on main (pushed): spec.md, research-notes.md, G1 gate packet
 - 2026-12-27 GATE G1: awaiting human decision
+- 2026-12-27T17:53:56+00:00 [01-requirements] cf7781c on main (pushed): 01-requirements: spec complete, G1 packet ready, awaiting human approval
+- 2026-12-27 GATE G1: APPROVED by Sajjad (via AskUserQuestion), six defaults approved
+- 2026-12-27 stage 2 dispatch: ux-ui-designer; stage 3 dispatch: web-architect (max 2 active)
+- 2026-12-27 17:58 UTC SubagentStart: web-architect
+- 2026-12-27 17:58 UTC SubagentStart: ux-ui-designer

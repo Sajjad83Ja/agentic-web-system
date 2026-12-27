@@ -13,24 +13,24 @@
   "stages": {
     "requirements": {
       "percent": 100.0,
-      "detail": "stage 1 done: spec.md (61 reqs, 36 Gherkin) + research-notes + G1 packet; awaiting human G1",
-      "status": "active",
+      "detail": "G1 approved: spec frozen (52 Must, 36 Gherkin, 6 defaults)",
+      "status": "done",
       "agent": "requirements-analyst",
-      "updated": "2026-12-27T17:53:31+00:00"
+      "updated": "2026-12-27T17:57:03+00:00"
     },
     "ux": {
-      "percent": 0,
-      "detail": "not started",
-      "status": "todo",
-      "agent": null,
-      "updated": null
+      "percent": 2.0,
+      "detail": "stage 2 dispatched: ux-ui-designer (reference board, art direction, prototypes, screenshots)",
+      "status": "active",
+      "agent": "ux-ui-designer",
+      "updated": "2026-12-27T17:58:05+00:00"
     },
     "architecture": {
-      "percent": 0,
-      "detail": "not started",
-      "status": "todo",
-      "agent": null,
-      "updated": null
+      "percent": 2.0,
+      "detail": "stage 3 dispatched: web-architect (design.md, openapi.yaml, ADRs, threat model)",
+      "status": "active",
+      "agent": "web-architect",
+      "updated": "2026-12-27T17:58:05+00:00"
     },
     "planning": {
       "percent": 0,
@@ -70,9 +70,9 @@
   },
   "gates": {
     "G1": {
-      "status": "pending",
-      "approver": null,
-      "updated": null
+      "status": "approved",
+      "approver": "Sajjad (via AskUserQuestion)",
+      "updated": "2026-12-27T17:57:03+00:00"
     },
     "G2": {
       "status": "pending",
@@ -104,8 +104,8 @@
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "a583fa7",
-    "last_stage": "01-requirements",
+    "last_commit": "68c056e",
+    "last_stage": "01-requirements-g1",
     "pending_push": false,
     "checkpoints": [
       {
@@ -125,9 +125,15 @@
         "commit": "a583fa7",
         "message": "01-requirements: spec.md, research-notes.md, G1 gate packet",
         "pushed": true
+      },
+      {
+        "stage": "01-requirements",
+        "commit": "cf7781c",
+        "message": "01-requirements: spec complete, G1 packet ready, awaiting human approval",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-27T17:37:49+00:00"
+    "updated": "2026-12-27T17:53:56+00:00"
   },
   "deploy": {
     "url": null,
