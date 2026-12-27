@@ -1,22 +1,22 @@
 {
-  "project": "(no project yet)",
-  "lane": null,
+  "project": "Campus Event — Persian RTL ticket booking",
+  "lane": "critical",
   "target": {
-    "repo": null,
-    "path": null
+    "repo": "https://github.com/Sajjad83Ja/campus-event",
+    "path": "C:/Users/sajjad/Documents/campus-event"
   },
   "budget": {
-    "used": 0,
-    "limit": 0,
+    "used": 0.0,
+    "limit": 2000000.0,
     "unit": "tokens"
   },
   "stages": {
     "requirements": {
-      "percent": 0,
-      "detail": "not started",
-      "status": "todo",
-      "agent": null,
-      "updated": null
+      "percent": 8.0,
+      "detail": "intake answered and recorded in target repo specs/001/intake.md",
+      "status": "active",
+      "agent": "orchestrator",
+      "updated": "2026-12-27T17:36:06+00:00"
     },
     "ux": {
       "percent": 0,
@@ -102,12 +102,19 @@
   },
   "task_counts": {},
   "git": {
-    "branch": null,
-    "remote": null,
-    "last_commit": null,
-    "last_stage": null,
+    "branch": "main",
+    "remote": "https://github.com/Sajjad83Ja/campus-event.git",
+    "last_commit": "c87f447",
+    "last_stage": "00-intake",
     "pending_push": false,
-    "checkpoints": []
+    "checkpoints": [
+      {
+        "stage": "00-intake",
+        "commit": "c87f447",
+        "message": "00-intake: baseline pointer, gitignore, intake record",
+        "pushed": true
+      }
+    ]
   },
   "deploy": {
     "url": null,
