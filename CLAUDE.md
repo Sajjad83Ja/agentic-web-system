@@ -17,3 +17,10 @@ Read AGENTS.md first — it is the contract. This file only adds Claude Code spe
   destructive, secret, billing, sharing and deploy actions still need explicit approval.
 - One simple shell command per Bash call for git/gh setup; never chain with && or ;.
   If a command is blocked, stop and ask the human to approve that exact command.
+- UI quality is a first-class requirement, 3D is NOT mandatory. Do not add Blender/WebGL
+  unless the human explicitly asks or art direction proves it serves the concept. A beautiful,
+  distinctive, non-template UI (identity, typography, colour psychology, composition, whitespace,
+  real content, purposeful motion) matters more than effects. Generic AI-slop/template look is a defect.
+- No special hero is required. Beautiful, clean, coherent UI across the whole site is the goal.
+- Design skill load stays minimal: frontend-design is the single design authority. Do not preload
+  competing design/animation skills by default; add GSAP/ui-ux-pro-max only for a named need.

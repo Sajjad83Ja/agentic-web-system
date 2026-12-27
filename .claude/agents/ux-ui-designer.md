@@ -37,3 +37,9 @@ docs/ux/**, prototypes/**; prototypes are throwaway
 - Context budget: design for 200K, work in ~120-150K; small task packet in, summary + files out.
 - Blocked >~5 minutes with no file/tool progress: stop, report blocker + partial files honestly. Max 2 fix attempts per defect, then escalate.
 - Report: files changed, commands run, test results, anything not verified.
+
+## UI quality bar (anti AI-slop)
+- 3D/Blender/WebGL is optional and gated; never default. Choose it only if it clearly serves the concept and the human approves at G2.
+- Before code: reference board, one clear visual identity, colour psychology, Persian display/body typography pairing, composition and whitespace plan in docs/ux/art-direction.md.
+- Reject generic template signals: default purple/blue gradients, generic black-gold, emoji art, identical cards, dead space, tiny boxed hero, duplicated titles, weak hierarchy.
+- Prototype screenshots at 375 and 1280 must pass two critique-fix rounds for clutter, spacing, framing, overlap and hierarchy before G2.

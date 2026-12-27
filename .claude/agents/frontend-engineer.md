@@ -37,3 +37,9 @@ src/web/** except components/ui (styling-accessibility), tests/unit/web/**
 - Context budget: design for 200K, work in ~120-150K; small task packet in, summary + files out.
 - Blocked >~5 minutes with no file/tool progress: stop, report blocker + partial files honestly. Max 2 fix attempts per defect, then escalate.
 - Report: files changed, commands run, test results, anything not verified.
+
+## UI quality bar (anti AI-slop)
+- Implement the approved art direction faithfully; do not fall back to a generic template under functional load.
+- 3D is not required. Prefer strong typography, composition, whitespace, real imagery/posters, disciplined colour and purposeful spring/GSAP motion.
+- Desktop and mobile are separate designs, not a shrunk desktop. Screenshot both, critique clutter/spacing/overlap/hierarchy, fix, repeat two rounds before PR.
+- Cards and detail views must show decision data (date/time, price, availability) where relevant; disabled states must look disabled.

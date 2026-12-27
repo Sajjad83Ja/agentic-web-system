@@ -33,3 +33,7 @@ description: Entry point. Human gives short topic+description; orchestrator runs
     separate target repo; max 2 fix attempts/defect; finish with MORNING-REPORT.md (stage, gates,
     tests, commit, deploy status, blockers) in target repo root. Broken morning output = present
     architecture + previous cinema evidence, no last-minute repair.
+15. UI quality gate: 3D/Blender/WebGL is optional, never mandatory. Stage 2 must produce reference
+    board + art direction (identity, colour psychology, typography, composition, whitespace) and
+    desktop/mobile prototype screenshots with two critique-fix rounds before G2. Generic AI-slop /
+    template look is a defect assigned back to ux-ui-designer/frontend-engineer, not a taste note.
