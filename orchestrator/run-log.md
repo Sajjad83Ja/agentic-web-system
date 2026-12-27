@@ -139,3 +139,8 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-28 00:27 UTC task B6 implementation finished by styling-accessibility (uncommitted in tree): 91 a11y tests green (+ B5 98 = 189 passed on merged main tree), axe 0 violations on SeatMap/forms/primitives/Countdown, CSS 46.74 kB (8.96 kB gz), JS initial unchanged 115.87 kB gz. code-reviewer dispatched for B6 review (scoped: styles, ui, SeatMap, Countdown, tests/a11y, axe-core dep).
 - 2026-12-28 00:27 UTC task B3 in_progress: integrations-jobs dispatched on backend lane (payments gateway, attempts, idempotent confirm, cancel, orders read; critical payment). B6 in_review on frontend lane. 2 active agents max respected.
   - B3 brief notes: router exported as createOrdersRouter(db,cfg,now) mounted at /api/orders via createApp mount option in tests; do NOT edit app.ts (B4 owns mount line); timeout-attempt expiry helper exported for C3 to wire into 30 s sweep.
+- 2026-12-27 21:19 UTC SubagentStart: code-reviewer
+- 2026-12-27 21:19 UTC SubagentStart: integrations-jobs
+
+- 2026-12-28 00:50 UTC gateway recovery: inference server on port 4099 back (user restarted it; 4099 LISTENING, HTTP 200). Both agents that died at 20:59 UTC (B3 integrations-jobs, B6 code-reviewer) had failed on ECONNREFUSED before producing anything; B6 work itself was complete on disk and committed by orchestrator as d916e96 after verification (tsc clean, 91/91 a11y tests, full suite 368/368).
+- 2026-12-28 00:50 UTC B3 re-dispatched on backend lane (integrations-jobs, brief unchanged; board commit 1aaa1e5); B6 code review dispatched on frontend lane (code-reviewer, scoped to styles/ui/SeatMap/Countdown/tests/a11y/axe-core). 2 active agents max respected.

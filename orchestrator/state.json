@@ -41,10 +41,10 @@
     },
     "build": {
       "percent": 43.3,
-      "detail": "Build: B6 design system/a11y components committed (d916e96), 368/368 tests pass, awaiting code review; B3 payments NOT started - agent died on gateway error (port 4099 down)",
+      "detail": "Build: B6 design system/a11y committed (d916e96) in code review; B3 payments re-dispatched on backend lane after gateway recovery",
       "status": "active",
-      "agent": "orchestrator",
-      "updated": "2026-12-27T21:13:37+00:00"
+      "agent": "integrations-jobs + code-reviewer",
+      "updated": "2026-12-27T21:19:43+00:00"
     },
     "verify": {
       "percent": 0,
@@ -101,8 +101,8 @@
     }
   },
   "task_counts": {
-    "todo": 10,
-    "in_progress": 0,
+    "todo": 9,
+    "in_progress": 1,
     "in_review": 1,
     "changes_requested": 0,
     "merged": 7,
