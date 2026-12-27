@@ -78,3 +78,13 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-27 task A2 merged: 19a7811 on task/A2-db, merge 2969b8c + board 0587c71 on main (pushed); code-reviewer APPROVE. DDL identical to design §3; 39 DB tests green; full suite 77 green; typecheck ok. Non-blocking notes carried: invariants CLI treats missing DB clean; seed demo data gated only by NODE_ENV (harden in C3); seedDatabase() does not self-validate password.
 - 2026-12-27 task A3 in_progress: api-engineer dispatched (branch task/A3-api-skeleton)
 
+- 2026-12-27T19:50:01+00:00 [05-build] 0b34430 on main (pushed): build: A2 merged (reviewed), A3 dispatched, board 2/18 merged
+- 2026-12-27 19:50 UTC SubagentStop: unknown
+- 2026-12-27 19:59 UTC SubagentStop: api-engineer
+- 2026-12-27 19:59 UTC SubagentStart: code-reviewer
+- 2026-12-27 19:59 UTC SubagentStop: unknown
+- 2026-12-27 20:01 UTC SubagentStop: code-reviewer
+- 2026-12-27 20:02 UTC SubagentStart: auth-engineer
+- 2026-12-27 task A3 merged: 465a3ed on task/A3-api-skeleton, merge on main (pushed); code-reviewer APPROVE. 28 A3 tests, full 105 green; express 5.3.0. Notes carried: validate chaining overwrites res.locals.valid; Retry-After needs details.retryAfterSeconds; TRUST_PROXY=true over-trusts.
+- 2026-12-27 task A4 in_progress: auth-engineer dispatched (branch task/A4-auth-core). Task B5 frontend foundations dispatched in parallel on frontend lane (same working tree, disjoint paths src/web/**, tests/unit/web/**; will be committed on task/B5-web-foundations after A4 merges)
+
