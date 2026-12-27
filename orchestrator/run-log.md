@@ -68,3 +68,13 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-27 task A1 merged: fd8caef on task/A1-workspace, merge a730f44 on main (pushed); code-reviewer APPROVE (4 non-blocking notes: Jalali date validity for B1, zod unknown-key message mapping for A3 validate, vitest passWithNoTests, expiry UTC rounding). 38 shared tests green, typecheck ok, traceability 8/58. board: 1 merged.
 - 2026-12-27 task A2 in_progress: database-engineer dispatched (branch task/A2-db)
 
+- 2026-12-27T19:35:16+00:00 [05-build] 21c534b on main (pushed): build: A1 merged (reviewed), A2 dispatched, board 1/18 merged
+- 2026-12-27 19:35 UTC SubagentStop: unknown
+- 2026-12-27 19:45 UTC SubagentStop: database-engineer
+- 2026-12-27 19:46 UTC SubagentStart: code-reviewer
+- 2026-12-27 19:46 UTC SubagentStop: unknown
+- 2026-12-27 19:49 UTC SubagentStop: code-reviewer
+- 2026-12-27 19:49 UTC SubagentStart: api-engineer
+- 2026-12-27 task A2 merged: 19a7811 on task/A2-db, merge 2969b8c + board 0587c71 on main (pushed); code-reviewer APPROVE. DDL identical to design §3; 39 DB tests green; full suite 77 green; typecheck ok. Non-blocking notes carried: invariants CLI treats missing DB clean; seed demo data gated only by NODE_ENV (harden in C3); seedDatabase() does not self-validate password.
+- 2026-12-27 task A3 in_progress: api-engineer dispatched (branch task/A3-api-skeleton)
+
