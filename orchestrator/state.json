@@ -12,11 +12,11 @@
   },
   "stages": {
     "requirements": {
-      "percent": 8.0,
-      "detail": "intake answered and recorded in target repo specs/001/intake.md",
+      "percent": 100.0,
+      "detail": "stage 1 done: spec.md (61 reqs, 36 Gherkin) + research-notes + G1 packet; awaiting human G1",
       "status": "active",
-      "agent": "orchestrator",
-      "updated": "2026-12-27T17:36:06+00:00"
+      "agent": "requirements-analyst",
+      "updated": "2026-12-27T17:53:31+00:00"
     },
     "ux": {
       "percent": 0,
@@ -103,9 +103,9 @@
   "task_counts": {},
   "git": {
     "branch": "main",
-    "remote": "https://github.com/Sajjad83Ja/campus-event.git",
-    "last_commit": "c87f447",
-    "last_stage": "00-intake",
+    "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
+    "last_commit": "a583fa7",
+    "last_stage": "01-requirements",
     "pending_push": false,
     "checkpoints": [
       {
@@ -113,8 +113,21 @@
         "commit": "c87f447",
         "message": "00-intake: baseline pointer, gitignore, intake record",
         "pushed": true
+      },
+      {
+        "stage": "00-intake",
+        "commit": "e21e86a",
+        "message": "00-intake: intake answers recorded, lane=critical, target campus-event, stage 1 dispatched",
+        "pushed": true
+      },
+      {
+        "stage": "01-requirements",
+        "commit": "a583fa7",
+        "message": "01-requirements: spec.md, research-notes.md, G1 gate packet",
+        "pushed": true
       }
-    ]
+    ],
+    "updated": "2026-12-27T17:37:49+00:00"
   },
   "deploy": {
     "url": null,

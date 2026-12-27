@@ -5,3 +5,9 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-27 [00-intake] c87f447 on main (pushed): baseline pointer, gitignore, intake record
 - 2026-12-27 stage 1 dispatch: requirements-analyst
 - 2026-12-27 17:37 UTC SubagentStart: requirements-analyst
+- 2026-12-27T17:37:49+00:00 [00-intake] e21e86a on main (pushed): 00-intake: intake answers recorded, lane=critical, target campus-event, stage 1 dispatched
+- 2026-12-27 17:38 UTC SubagentStop: unknown
+- 2026-12-27 17:52 UTC SubagentStop: requirements-analyst
+- 2026-12-27 stage 1 complete: spec.md 61 reqs (52 Must), 36 Gherkin, research-notes; G1 packet prepared
+- 2026-12-27 [01-requirements] a583fa7 on main (pushed): spec.md, research-notes.md, G1 gate packet
+- 2026-12-27 GATE G1: awaiting human decision
