@@ -113,3 +113,9 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-27 task B5 implementation finished (untracked, under review): 98 web tests green, vite build ok (initial JS 115.86 kB gzip), jalaali-js lazy chunk 2.58 kB. Reviewer dispatched.
 - 2026-12-27 task B2 in_progress: api-engineer dispatched (branch task/B2-holds) - atomic claim/checkout/sweep, critical concurrency. B5 in_review on frontend lane.
 
+- 2026-12-27T20:29:55+00:00 [05-build] 6f2d45c on main (pushed): build: B1 merged (reviewed); B5 implementation done in review; B2 dispatched, board 5/18 merged
+- 2026-12-27 20:31 UTC SubagentStop: code-reviewer
+- 2026-12-27 20:32 UTC SubagentStart: styling-accessibility
+- 2026-12-27 task B5 merged: d334c08 on task/B5-web-foundations, merge ea471b4 + board b1445ea on main (pushed); code-reviewer APPROVE. 136 web+shared tests; initial JS 115.86 kB gz. Notes carried: query retry is safe superset; vite strictPort false; placeholder comments name wrong successor (cosmetic); App.tsx handler wiring covered only by C1 E2E.
+- 2026-12-28 task B6 in_progress: styling-accessibility dispatched (design tokens/CSS/SeatMap/Countdown, axe) alongside B2 on backend lane.
+
