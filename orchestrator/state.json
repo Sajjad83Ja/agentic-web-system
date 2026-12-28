@@ -40,11 +40,11 @@
       "updated": "2026-12-27T19:14:04+00:00"
     },
     "build": {
-      "percent": 89.0,
-      "detail": "16/18 merged: C1 E2E suite merged (8b06198; 29/29 chromium green, invariants clean, axe 0 violations, review APPROVE). Perf round 1 left /register CLS and /events LCP over budget (attempts 1/2). Next: C4 (frontend-engineer: perf round 2 + carried nits) and C5 (devops-engineer: CI workflow) in flight.",
-      "status": "active",
+      "percent": 100.0,
+      "detail": "C1-C5 merged (18/18 tasks): API + web app + E2E/axe suite + perf round 2 + CI workflow; evidence: 671 unit tests, E2E 29/29 chromium (invariants clean, axe 0 serious/critical), initial JS 129.0 KB gz (51.6% of 250 KB), Lighthouse / 99, /login 99, /register 100 PASS, /events/:id 96/100 LCP 2658 ms vs 2500 ms OPEN MISS (react-router dev-build resolution, carried to verify); CI run queued on b13ce7a",
+      "status": "done",
       "agent": "frontend-engineer, devops-engineer",
-      "updated": "2026-12-28T08:22:48+00:00"
+      "updated": "2026-12-28T13:39:04+00:00"
     },
     "verify": {
       "percent": 0,
@@ -102,16 +102,16 @@
   },
   "task_counts": {
     "todo": 0,
-    "in_progress": 2,
+    "in_progress": 0,
     "in_review": 0,
     "changes_requested": 0,
-    "merged": 16,
+    "merged": 18,
     "blocked": 0
   },
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "2557a80",
+    "last_commit": "3edaf3b",
     "last_stage": "05-build",
     "pending_push": false,
     "checkpoints": [
@@ -402,9 +402,15 @@
         "commit": "2557a80",
         "message": "build: C4 + C5 in_progress on board (0890bc2); dispatch notes logged",
         "pushed": true
+      },
+      {
+        "stage": "05-build",
+        "commit": "3edaf3b",
+        "message": "build: watchdog - C4 + C5 agents hit gateway 503/429 at startup; retrying once",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-28T08:41:08+00:00"
+    "updated": "2026-12-28T09:29:32+00:00"
   },
   "deploy": {
     "url": null,
