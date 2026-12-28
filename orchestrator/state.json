@@ -54,18 +54,18 @@
       "updated": "2026-12-28T16:42:37+00:00"
     },
     "release": {
-      "percent": 10.0,
-      "detail": "Stage 7 release prep: devops-engineer writing rollback plan first, then release notes + G6 packet (NO deploy; deploy needs G6 + explicit human approval for a named machine/domain)",
-      "status": "active",
+      "percent": 100.0,
+      "detail": "Stage 7 release done: G6 APPROVED by Sajjad (2026-12-28); rollback plan + release notes (0.0.0) + checklist committed (54afb6b); release SHA 54afb6b CI green (52340872900); NOT DEPLOYED (no machine/domain approved)",
+      "status": "done",
       "agent": "devops-engineer",
-      "updated": "2026-12-28T16:42:51+00:00"
+      "updated": "2026-12-28T17:09:20+00:00"
     },
     "operate": {
-      "percent": 0,
-      "detail": "not started",
-      "status": "todo",
-      "agent": null,
-      "updated": null
+      "percent": 10.0,
+      "detail": "Stage 8 operate: monitoring-sre (runbooks/alerts) + documentation-engineer (README, CHANGELOG, docs) dispatched; no deployment (deploy NOT approved)",
+      "status": "active",
+      "agent": "monitoring-sre+documentation",
+      "updated": "2026-12-28T17:11:59+00:00"
     }
   },
   "gates": {
@@ -95,9 +95,9 @@
       "updated": "2026-12-28T16:42:19+00:00"
     },
     "G6": {
-      "status": "pending",
-      "approver": null,
-      "updated": null
+      "status": "approved",
+      "approver": "Sajjad (via AskUserQuestion)",
+      "updated": "2026-12-28T16:57:08+00:00"
     }
   },
   "task_counts": {
@@ -111,8 +111,8 @@
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "cb9ba28",
-    "last_stage": "05-build",
+    "last_commit": "a06e72d",
+    "last_stage": "07-release",
     "pending_push": false,
     "checkpoints": [
       {
@@ -414,9 +414,15 @@
         "commit": "cb9ba28",
         "message": "build: C4 + C5 merged (18/18) - build stage done; CI run queued on b13ce7a; event-detail LCP miss carried to verify",
         "pushed": true
+      },
+      {
+        "stage": "07-release",
+        "commit": "a06e72d",
+        "message": "gates: G4 + G5 approved by human; Stage 6 verify done; Stage 7 release prep dispatched",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-28T13:39:16+00:00"
+    "updated": "2026-12-28T16:43:36+00:00"
   },
   "deploy": {
     "url": null,
