@@ -47,18 +47,18 @@
       "updated": "2026-12-28T13:39:04+00:00"
     },
     "verify": {
-      "percent": 0,
-      "detail": "not started",
-      "status": "todo",
+      "percent": 100.0,
+      "detail": "Stage 6 verify done: G4 APPROVED and G5 APPROVED by Sajjad (2026-12-28); DEF-01 closed (LCP 760 ms), SEC-01..04/09/10 fixed, V1-V18 verified, CI run 52336103942 green on a4350e9; main at 0c30c70+ (packets)",
+      "status": "done",
       "agent": null,
-      "updated": null
+      "updated": "2026-12-28T16:42:37+00:00"
     },
     "release": {
-      "percent": 0,
-      "detail": "not started",
-      "status": "todo",
-      "agent": null,
-      "updated": null
+      "percent": 10.0,
+      "detail": "Stage 7 release prep: devops-engineer writing rollback plan first, then release notes + G6 packet (NO deploy; deploy needs G6 + explicit human approval for a named machine/domain)",
+      "status": "active",
+      "agent": "devops-engineer",
+      "updated": "2026-12-28T16:42:51+00:00"
     },
     "operate": {
       "percent": 0,
@@ -85,14 +85,14 @@
       "updated": "2026-12-27T19:14:03+00:00"
     },
     "G4": {
-      "status": "pending",
-      "approver": null,
-      "updated": null
+      "status": "approved",
+      "approver": "Sajjad (via AskUserQuestion)",
+      "updated": "2026-12-28T16:42:13+00:00"
     },
     "G5": {
-      "status": "pending",
-      "approver": null,
-      "updated": null
+      "status": "approved",
+      "approver": "Sajjad (via AskUserQuestion)",
+      "updated": "2026-12-28T16:42:19+00:00"
     },
     "G6": {
       "status": "pending",
@@ -111,7 +111,7 @@
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "3edaf3b",
+    "last_commit": "cb9ba28",
     "last_stage": "05-build",
     "pending_push": false,
     "checkpoints": [
@@ -408,9 +408,15 @@
         "commit": "3edaf3b",
         "message": "build: watchdog - C4 + C5 agents hit gateway 503/429 at startup; retrying once",
         "pushed": true
+      },
+      {
+        "stage": "05-build",
+        "commit": "cb9ba28",
+        "message": "build: C4 + C5 merged (18/18) - build stage done; CI run queued on b13ce7a; event-detail LCP miss carried to verify",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-28T09:29:32+00:00"
+    "updated": "2026-12-28T13:39:16+00:00"
   },
   "deploy": {
     "url": null,
