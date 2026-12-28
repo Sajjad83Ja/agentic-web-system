@@ -111,7 +111,7 @@
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "a8d3d34",
+    "last_commit": "6daec8a",
     "last_stage": "05-build",
     "pending_push": false,
     "checkpoints": [
@@ -378,9 +378,15 @@
         "commit": "a8d3d34",
         "message": "build: C1 E2E 28/28 green; product fixes merged (6e84666); C1 in_review on task/C1-e2e-suite (a193063), review in flight",
         "pushed": true
+      },
+      {
+        "stage": "05-build",
+        "commit": "6daec8a",
+        "message": "build: C1 review CHANGES_REQUESTED (refunded-ticket flow missing; smoke projects not gated) -> board changes_requested, fix round 1 in flight",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-28T06:52:51+00:00"
+    "updated": "2026-12-28T07:11:35+00:00"
   },
   "deploy": {
     "url": null,
