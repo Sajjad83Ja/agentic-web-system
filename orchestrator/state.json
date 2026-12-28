@@ -41,10 +41,10 @@
     },
     "build": {
       "percent": 85.6,
-      "detail": "15/18 merged (B9 admin pages merged, reviewed APPROVE); C1 Playwright E2E + axe in progress; perf-fix round 1 in progress (D1 compression writing, D2-D4 queued); C4, C5 todo",
+      "detail": "15/18 merged; C1 Playwright E2E + axe in progress (running suite); perf-fix round 1 done (D1 compression + D3 home CLS fixed; /register CLS 0.14 and event LCP 2.95 s still over) -> in review; C4, C5 todo",
       "status": "active",
-      "agent": "test-engineer (C1), frontend-performance (perf-fix 1)",
-      "updated": "2026-12-28T02:06:01+00:00"
+      "agent": "test-engineer (C1), code-reviewer (perf-fix 1 review)",
+      "updated": "2026-12-28T02:57:20+00:00"
     },
     "verify": {
       "percent": 0,
@@ -111,7 +111,7 @@
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "98b9e76",
+    "last_commit": "4a3974d",
     "last_stage": "05-build",
     "pending_push": false,
     "checkpoints": [
@@ -342,9 +342,15 @@
         "commit": "98b9e76",
         "message": "build: B9 fix round 1 -> re-review (8/8 findings addressed, 85 tests); perf-fix round 1 status check sent",
         "pushed": true
+      },
+      {
+        "stage": "05-build",
+        "commit": "4a3974d",
+        "message": "build: B9 merged (reviewed APPROVE, 15/18); C1 Playwright E2E + axe dispatched; perf-fix round 1 writing D1",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-28T02:01:32+00:00"
+    "updated": "2026-12-28T02:06:18+00:00"
   },
   "deploy": {
     "url": null,
