@@ -41,10 +41,10 @@
     },
     "build": {
       "percent": 89.0,
-      "detail": "15/18 merged + perf-fix round 1 + product fixes (6e84666). C1 E2E: chromium 28/28, invariants clean, axe 0 violations; C1 review CHANGES_REQUESTED (missing refunded-ticket flow; firefox/webkit smoke projects not gated; teardown not failing on invariant violations) -> C1 fix round 1 (test-engineer) in flight on task/C1-e2e-suite. Then re-review, merge, C4 (perf round 2 + carried nits), C5 (CI).",
+      "detail": "16/18 merged: C1 E2E suite merged (8b06198; 29/29 chromium green, invariants clean, axe 0 violations, review APPROVE). Perf round 1 left /register CLS and /events LCP over budget (attempts 1/2). Next: C4 (frontend-engineer: perf round 2 + carried nits) and C5 (devops-engineer: CI workflow) in flight.",
       "status": "active",
-      "agent": "test-engineer (C1 fix round 1)",
-      "updated": "2026-12-28T07:10:25+00:00"
+      "agent": "frontend-engineer, devops-engineer",
+      "updated": "2026-12-28T08:22:48+00:00"
     },
     "verify": {
       "percent": 0,
@@ -104,14 +104,14 @@
     "todo": 2,
     "in_progress": 0,
     "in_review": 0,
-    "changes_requested": 1,
-    "merged": 15,
+    "changes_requested": 0,
+    "merged": 16,
     "blocked": 0
   },
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "6daec8a",
+    "last_commit": "c4fb6b8",
     "last_stage": "05-build",
     "pending_push": false,
     "checkpoints": [
@@ -384,9 +384,15 @@
         "commit": "6daec8a",
         "message": "build: C1 review CHANGES_REQUESTED (refunded-ticket flow missing; smoke projects not gated) -> board changes_requested, fix round 1 in flight",
         "pushed": true
+      },
+      {
+        "stage": "05-build",
+        "commit": "c4fb6b8",
+        "message": "build: C1 review CHANGES_REQUESTED (refunded-ticket flow missing; smoke projects not gated) -> board changes_requested, fix round 1 in flight",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-28T07:11:35+00:00"
+    "updated": "2026-12-28T07:14:54+00:00"
   },
   "deploy": {
     "url": null,
