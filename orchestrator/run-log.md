@@ -223,3 +223,17 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 - 2026-12-28 task B7 (student pages 1) fix round 1 by frontend-engineer: shared rateLimit.ts (createRateLimitInfo, useRateLimitLock, rateLimitMessage, RATE_LIMIT_TITLE), RegisterPage 429 handling, FeaturedPlaybill, closedReasonForEvent, AuthFormSkeleton/AUTH_LOADING_TEXT, ?page= clamp, color-mix tokens, 409 SEAT_UNAVAILABLE clears selection. Re-review code-reviewer APPROVE (256 tests; main JS 131.01 kB gz; CSS 10.33 kB gz; 1 non-blocking: EventsPage.tsx:520 section head renders when list empty). Merged task/B7-student-pages-1 -> main (9c1f8fd, 95844bc); board B7 merged (12/18).
 - 2026-12-28 C2 (perf budgets) board scope adjusted (+reports/perf/**, +package.json/package-lock.json devDependencies only) and moved in_progress (02d1d03), then reset to todo and deferred: npm run build -w @campus-event/web / Lighthouse would race with B8's in-flight frontend edits. C2 to be dispatched once B8 implementation lands.
 - 2026-12-28 task B8 (student pages 2: checkout, gateway, result, my tickets) moved in_progress and dispatched to frontend-engineer (293b4df). Owned: src/web/src/features/{holds,checkout,payment,tickets}/**, tests/unit/web/features/payment/**. Must keep routes.tsx default exports + routes.test.tsx h1 headings green.
+- 2026-12-27T22:25:42+00:00 [05-build] 80af958 on main (pushed): build: C3 merged (11/18), B7 merged (12/18); B8 student pages 2 dispatched; C2 deferred
+- 2026-12-27 22:26 UTC SubagentStop: unknown
+- 2026-12-27 22:29 UTC SubagentStop: unknown
+- 2026-12-27 22:56 UTC SubagentStop: unknown
+- 2026-12-27 23:11 UTC SubagentStop: unknown
+- 2026-12-27 23:27 UTC SubagentStop: frontend-engineer
+- 2026-12-27 23:27 UTC SubagentStart: frontend-engineer
+- 2026-12-28 watchdog: B8 frontend-engineer agent stopped mid-turn (last message 'extract prototype CSS') with zero files written — placeholders unchanged, no tests dir. Inspected git status + owned dirs; resumed the same agent once with an explicit instruction to write files, run the three verification commands and report. No scope change.
+- 2026-12-27 23:47 UTC SubagentStop: unknown
+- 2026-12-28 00:14 UTC SubagentStop: frontend-engineer
+- 2026-12-28 00:15 UTC SubagentStart: code-reviewer
+- 2026-12-28 00:15 UTC SubagentStart: frontend-performance
+- 2026-12-28 task B8 implementation done (resumed agent): 13 files, +5155/-25 — CheckoutPage (hold summary, Countdown, pay->checkout->gateway, 409 HOLD_EXPIRED, onExpire invalidates events+hold), PaymentPage (card form dir=ltr, Persian digits normalized, TEST_CARD_TABLE hint, attempt->confirm with one randomUUID key per attempt, same key on retry, amount=order.totalToman, timeout-card polling, cancel), PaymentResultPage (paid/declined/timeout/cancelled/expired/refunded/pending), TicketsPage (stubs, Jalali, LTR code, refunded badge+amount, pagination). Web 19 files/299 tests; tsc clean; build initial JS 136.09 kB gz. Board B8 in_review (41d8f9f); code-reviewer b8-review dispatched.
+- 2026-12-28 C2 perf budgets dispatched to frontend-performance (board C2 in_progress, cac84c3): perf-budgets.json, lighthouserc.json, scripts/perf/{check-size.mjs,lighthouse.mjs,latency.ts}, reports/perf/**, root devDeps (lighthouse, autocannon). Two active: b8-review (read-only) + C2 (disjoint paths).
