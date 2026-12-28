@@ -40,11 +40,11 @@
       "updated": "2026-12-27T19:14:04+00:00"
     },
     "build": {
-      "percent": 70.6,
-      "detail": "12/18 merged; B8 student pages 2 in review (13 files, web 299 tests); C2 perf budgets in progress (lighthouse/autocannon/size)",
+      "percent": 74.4,
+      "detail": "13/18 merged (B8 student pages 2 reviewed+merged, web 299 tests); C2 perf budgets in progress; B9 admin pages next once C2 finishes (avoid build race)",
       "status": "active",
-      "agent": "code-reviewer (B8), frontend-performance (C2)",
-      "updated": "2026-12-28T00:16:18+00:00"
+      "agent": "frontend-performance (C2)",
+      "updated": "2026-12-28T00:30:55+00:00"
     },
     "verify": {
       "percent": 0,
@@ -103,15 +103,15 @@
   "task_counts": {
     "todo": 4,
     "in_progress": 1,
-    "in_review": 1,
+    "in_review": 0,
     "changes_requested": 0,
-    "merged": 12,
+    "merged": 13,
     "blocked": 0
   },
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "80af958",
+    "last_commit": "19f932c",
     "last_stage": "05-build",
     "pending_push": false,
     "checkpoints": [
@@ -300,9 +300,15 @@
         "commit": "80af958",
         "message": "build: C3 merged (11/18), B7 merged (12/18); B8 student pages 2 dispatched; C2 deferred",
         "pushed": true
+      },
+      {
+        "stage": "05-build",
+        "commit": "19f932c",
+        "message": "build: B8 implementation done -> in review (299 web tests); C2 perf budgets dispatched",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-27T22:25:42+00:00"
+    "updated": "2026-12-28T00:16:38+00:00"
   },
   "deploy": {
     "url": null,
