@@ -264,3 +264,8 @@ Append-only. Orchestrator records stage starts/stops, gate decisions, checkpoint
 keys comments vs 9; urlState.ts:19 generic UUID regex vs UUID_V4_REGEX). Board B9 changes_requested (d60e107); fix round 1 sent back to implementer (same agent). Perf-fix round 1 still running (frontend-performance).
 - 2026-12-28 01:55 UTC SubagentStop: unknown
 - 2026-12-28 01:55 UTC SubagentStop: unknown
+- 2026-12-28T01:55:40+00:00 [05-build] ebd464e on main (pushed): build: B9 review CHANGES_REQUESTED -> fix round 1; perf-fix round 1 in progress
+- 2026-12-28 02:00 UTC SubagentStop: frontend-engineer
+- 2026-12-28 02:00 UTC SubagentStop: unknown
+- 2026-12-28 02:00 UTC SubagentStart: code-reviewer
+- 2026-12-28 02:01 UTC B9 fix round 1 submitted -> in_review (board commit bb0ec94). Implementer reports all 8 findings addressed (pinned Date via vi.useFakeTimers toFake:['Date'] + PINNED_NOW_ISO; cancelled status lock «لغوشده»; removed focus outline:none; explicit ARIA roles on tables; aria-describedby cancel explanation; .admin-table--events applied; 9-key comments; UUID_V4_REGEX). Self-reported: npx vitest run tests/unit/web/features/admin tests/unit/web/routes.test.tsx -> 6 files / 85 tests passed; tsc -p src/web/tsconfig.json --noEmit clean. Not run this round (perf-fix concurrent): build/size/Lighthouse. Re-review dispatched to code-reviewer (same reviewer agent).
