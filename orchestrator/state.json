@@ -41,10 +41,10 @@
     },
     "build": {
       "percent": 89.0,
-      "detail": "15/18 merged + perf-fix round 1. Product fixes merged (6e84666: ErrorSummary targets, SeatMap kbd, UTC copy, post-cancel focus; review APPROVE). C1 E2E 28/28 chromium, invariants clean, axe 0 violations; C1 -> in_review (board 0d2c2f1, task branch task/C1-e2e-suite a193063); code-reviewer reviewing C1. Full vitest 52 files / 660 tests; typecheck ok; traceability 58/58. Next: C4 (perf round 2 + carried nits) + C5 (CI).",
+      "detail": "15/18 merged + perf-fix round 1 + product fixes (6e84666). C1 E2E: chromium 28/28, invariants clean, axe 0 violations; C1 review CHANGES_REQUESTED (missing refunded-ticket flow; firefox/webkit smoke projects not gated; teardown not failing on invariant violations) -> C1 fix round 1 (test-engineer) in flight on task/C1-e2e-suite. Then re-review, merge, C4 (perf round 2 + carried nits), C5 (CI).",
       "status": "active",
-      "agent": "code-reviewer (C1 review)",
-      "updated": "2026-12-28T06:51:11+00:00"
+      "agent": "test-engineer (C1 fix round 1)",
+      "updated": "2026-12-28T07:10:25+00:00"
     },
     "verify": {
       "percent": 0,
@@ -103,15 +103,15 @@
   "task_counts": {
     "todo": 2,
     "in_progress": 0,
-    "in_review": 1,
-    "changes_requested": 0,
+    "in_review": 0,
+    "changes_requested": 1,
     "merged": 15,
     "blocked": 0
   },
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "a7fda7a",
+    "last_commit": "a8d3d34",
     "last_stage": "05-build",
     "pending_push": false,
     "checkpoints": [
@@ -372,9 +372,15 @@
         "commit": "a7fda7a",
         "message": "build: C1 E2E re-run 27/28 (invariants clean); a11y fixes reviewed APPROVE + 2 nits applied; post-cancel focus defect -> frontend-engineer fix in flight",
         "pushed": true
+      },
+      {
+        "stage": "05-build",
+        "commit": "a8d3d34",
+        "message": "build: C1 E2E 28/28 green; product fixes merged (6e84666); C1 in_review on task/C1-e2e-suite (a193063), review in flight",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-28T06:22:10+00:00"
+    "updated": "2026-12-28T06:52:51+00:00"
   },
   "deploy": {
     "url": null,
