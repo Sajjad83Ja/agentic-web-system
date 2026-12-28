@@ -41,10 +41,10 @@
     },
     "build": {
       "percent": 85.6,
-      "detail": "15/18 merged; C1 Playwright E2E + axe in progress (running suite); perf-fix round 1 done (D1 compression + D3 home CLS fixed; /register CLS 0.14 and event LCP 2.95 s still over) -> in review; C4, C5 todo",
+      "detail": "15/18 merged (perf-fix round 1 landed e9840f9: compression + preloads + CLS skeletons; 2 Lighthouse budgets still over, attempts 1/2); C1 E2E 21/28 on first full chromium run -> triage: 4 test-side (C1 fix round 1) + 3 product defects (ErrorSummary target-size, SeatMap hint kbd, admin UTC hint); C4, C5 todo",
       "status": "active",
-      "agent": "test-engineer (C1), code-reviewer (perf-fix 1 review)",
-      "updated": "2026-12-28T02:57:20+00:00"
+      "agent": "test-engineer (C1 fix round 1), styling-accessibility (a11y defect fixes)",
+      "updated": "2026-12-28T05:43:24+00:00"
     },
     "verify": {
       "percent": 0,
@@ -111,7 +111,7 @@
   "git": {
     "branch": "main",
     "remote": "https://github.com/Sajjad83Ja/agentic-web-system.git",
-    "last_commit": "4a3974d",
+    "last_commit": "e3a8caf",
     "last_stage": "05-build",
     "pending_push": false,
     "checkpoints": [
@@ -348,9 +348,15 @@
         "commit": "4a3974d",
         "message": "build: B9 merged (reviewed APPROVE, 15/18); C1 Playwright E2E + axe dispatched; perf-fix round 1 writing D1",
         "pushed": true
+      },
+      {
+        "stage": "05-build",
+        "commit": "e3a8caf",
+        "message": "build: perf-fix round 1 done -> in review (D1+D3 fixed, 2 Lighthouse budgets still over); C1 E2E running",
+        "pushed": true
       }
     ],
-    "updated": "2026-12-28T02:06:18+00:00"
+    "updated": "2026-12-28T02:57:31+00:00"
   },
   "deploy": {
     "url": null,
